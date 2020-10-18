@@ -2,11 +2,8 @@ Table of contents
 
 [**Home**](Home)
 
-[1. Introduction](1. Introduction)
-
-
-
 [1. Getting started](Getting_started)
+
  - [Tools and Commands](tools_and_commands)
  - [Programs and libraries](Programs_and_libraries)
  - [Running Ipython Jupyter Notebook on a Server](Running_Ipython_on_a_Server)
