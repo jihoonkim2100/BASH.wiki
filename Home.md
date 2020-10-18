@@ -1,1 +1,1 @@
-Welcome to the BASH wiki!
+Welcome to the Environment setting wiki!
