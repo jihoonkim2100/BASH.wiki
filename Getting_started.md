@@ -1,6 +1,6 @@
 [**HOME**](Home) » [**1. Getting Started**](Getting_started)
 
-# Overview
+# Contents
 
-Previous page [Home](Home)
-Next page [Overview](overview)
+- Previous page: [Home](Home)
+- Next page: [Overview](overview)
