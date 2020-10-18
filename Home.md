@@ -1,4 +1,3 @@
-[**HOME**](Home)
 
 Welcome to the Environment setting wiki!
 
