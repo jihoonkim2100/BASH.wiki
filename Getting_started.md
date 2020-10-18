@@ -3,5 +3,5 @@
 
 
 ***
-* _Previous chapter: [Home](Home)_
-* _Next page: [Overview](overview)_
+* _Previous: [Home](Home)_
+* _Next: [Overview](overview)_
