@@ -3,5 +3,5 @@
 # Contents
 
 ***
-* _Previous chapter: [1. Getting started](Getting_started)_
-* _Next chapter: [2. Window Subsystem for Linux 2](WSL2)_
+* _Previous: [1. Getting started](Getting_started)_
+* _Next: [2. Window Subsystem for Linux 2](WSL2)_
